@@ -1,3 +1,5 @@
+
+
 # Machine-Learning-based-parameter-tuning-strategy-for-MMC-based-topology-optimization
 _all of the code for this study 
 
@@ -10,7 +12,7 @@ pkl文件是利用机器学习训练好的模型,用于图像识别，文件名�
 
 Lshape和cantilever-beam压缩包是机器学习的训练数据
 
-* `完整运行代码需要安装scilit-learning 0.23.0版本`<br>
+* `完整运行代码需要安装scikit-learn 0.23.0版本`<br>
 * `opencv 包含SIFT算法的全功能opencv，附件给出了安装方式`
 
 
@@ -40,4 +42,3 @@ Lshape和cantilever-beam压缩包是机器学习的训练数据
   ![算例1悬臂梁的优化结果](https://github.com/yoton12138/Machine-Learning-based-parameter-tuning-strategy-for-MMC-based-topology-optimization/blob/master/img/%E6%82%AC%E8%87%82.png)
 * 算例2 L型梁的优化结果 
   ![算例2L梁的优化结果](https://github.com/yoton12138/Machine-Learning-based-parameter-tuning-strategy-for-MMC-based-topology-optimization/blob/master/img/L%E6%A2%81.png)
-
